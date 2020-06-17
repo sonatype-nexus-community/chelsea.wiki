@@ -2,7 +2,7 @@ This wiki is here to detail the specific goals of the `chelsea` project.
 
 ## Goal
 
-Chelsea should be the best in class RubyGems scanner for finding vulnerable dependencies that you as a Developer as using.
+Chelsea should be the best in class RubyGems scanner for finding vulnerable dependencies that a developer is using.
 
 ### Sub Goals
 
