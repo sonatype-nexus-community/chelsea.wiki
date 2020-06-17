@@ -13,3 +13,7 @@ Success Metrics:
 - We see increased usage of Chelsea with OSS Index by Ruby developers in the wild
 - We see increased usage of Chelsea by customers of Sonatype scanning Ruby projects backed by RubyGems (bundler)
 - We see consistently high scores when UX testing with developers
+
+Who can help me with getting involved in this project:
+
+@DarthHater is the overall product lead/manager of this project, and @gmohre is functioning as the technical lead in the community. You can ask @DarthHater about features, and bugs, and see what would be good to jump in to, and @gmohre can provide a technical look at your solutions! @DarthHater can provide usage information if you'd like to see if your feature helped further one of our goals!
